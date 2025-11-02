@@ -1,0 +1,96 @@
+
+h1{
+    font-size: 50px;
+}
+
+td{
+    height: 40px;
+    width: 40px;
+    
+    
+}
+.onep{
+    line-height: 5px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bolder;
+    
+      
+}
+.secondp{
+    line-height: 5px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bolder;
+}
+.group1{
+     background-color: #517fa4;
+}
+.group2{
+    background-color: #e25344;
+
+}
+.group3{
+     background-color:#fff023 ;
+}
+.group4orange{
+    background-color:#ff9520 ;
+}
+.group5pink{
+    background-color: #ff82a5;
+}
+.group6lightpink{
+    background-color: #ff82a5;
+}
+.group7grey{
+    background-color: #8d589d;
+} 
+.group8secbule{
+    background-color: #4f7ea4;
+}
+.group9darkbule{
+    background-color: #76caed;
+}
+.group10green{
+    background-color: #8dc84c;
+}
+
+.group1:hover{
+     transition: 2s ease;
+    transform: rotateX(360deg);
+}
+.group2:hover{
+     transition: 2s ease;
+    transform: rotateX(360deg);
+}.group3:hover{
+     transition: 2s ease;
+    transform: rotateX(360deg);
+}.group4orange:hover{
+     transition: 2s ease;
+    transform: rotateX(360deg);
+}
+.group5pink:hover{
+     transition: 2s ease;
+    transform: rotateX(360deg);
+}
+.group6lightpink:hover{
+     transition: 2s ease;
+    transform: rotateX(360deg);
+}
+.group7grey:hover{
+    transition: 2s ease;
+    transform: rotateX(360deg);
+} 
+.group8secbule:hover{
+     transition: 2s ease;
+    transform: rotateX(360deg);
+}
+.group9darkbule:hover{
+     transition: 2s ease;
+    transform: rotateX(360deg);
+}
+.group10green:hover{
+     transition: 2s ease;
+    transform: rotateX(360deg);
+}
+
